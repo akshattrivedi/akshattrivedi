@@ -16,9 +16,9 @@
 
 
 ## Connect with me:
-[<img align="left" alt="Website" width="30px" src="https://raw.githubusercontent.com/iconic/open-iconic/master/svg/globe.svg" />][website]
-[<img align="left" alt="LinkedIn" width="30px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />][linkedin]
-[<img align="left" alt="Resume (Google Drive)" width="30px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/googledrive.svg" />][resume]
+[<img align="left" alt="Website" width="30px" src="https://cdn.jsdelivr.net/npm/@twemoji/svg@15.0.0/1f30e.svg" />][website]
+[<img align="left" alt="LinkedIn" width="30px" src="https://upload.wikimedia.org/wikipedia/commons/8/81/LinkedIn_icon.svg" />][linkedin]
+[<img align="left" alt="Resume (Google Drive)" width="30px" src="https://upload.wikimedia.org/wikipedia/commons/5/5f/Google_Drive_icon_%282026%29.svg" />][resume]
 
 <br />
 
